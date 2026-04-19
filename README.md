@@ -1,3 +1,8 @@
+#video recorded link 
+
+link : https://drive.google.com/file/d/1pSWwKkth4dYXV5J_tyBQx-1N4Z6iWZQZ/view?usp=sharing
+
+
 # ShopWave Agent — Full Stack
 
 **Agentic AI Hackathon 2026 | React + FastAPI + Groq (Free)**
