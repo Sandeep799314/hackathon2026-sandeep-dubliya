@@ -1,0 +1,9 @@
+[
+  {
+    "event": "ticket_resolved",
+    "ticket_id": "TKT-009",
+    "tool_calls_made": 0,
+    "iterations": 1,
+    "timestamp": "2026-04-19T15:22:58.281648+00:00"
+  }
+]
